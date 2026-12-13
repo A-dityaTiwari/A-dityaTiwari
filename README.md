@@ -1,77 +1,192 @@
+
+<!-- ================= HEADER ================= -->
+
 <div align="center">
-<img width=900 src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&pause=1000&color=8A7CFF&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+Profile!;I+can+fix+the+world+but+they+won't+give+me+the+source+code;Always+learning+something+new!" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:312E81,100:6366F1&height=200&section=header&text=ADITYA%20TIWARI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=BS%20Data%20Science%20%40%20IIT%20Madras&descSize=17&descAlignY=60&animation=fadeIn" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Learning+%7C+Building+%7C+Exploring;Exploring+Data+Science+%26+AI;Turning+Ideas+Into+Projects" />
+
 </div>
 
-## ◆ About Me
-- 🔭 I'm currently working on **Web development and Python projects for now**
-- 🌱 I'm currently learning **Python**
-- ⚡ Fun fact: I believe learning something new is the best part of coding!
-- 🎯 Goal: Become a skilled AI/ML Engineer and contribute to innovative projects
-- 💡 I love exploring new technologies and solving complex problems
-
-## ◆ Programming Languages
-<p align="center">
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-</a> 
-  
- <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-</a> 
-  
- <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-</a> 
-
- <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-</a> 
-</p>
-
-## ◆ Tools
-<p align="center">
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green" alt="PyCharm"/>
-  
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-</a> 
-
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</p>
-
-## ◆ GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=A-dityaTiwari&theme=radical&hide_border=false&include_all_commits=false&count_private=false" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-dityaTiwari&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=A-dityaTiwari&theme=radical&hide_border=false" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=A-dityaTiwari&theme=github-compact" alt="Activity Graph" />
-</p>
-
-## ◆ ◆Contact Me
-<p align="center">
-  <a href="mailto:tiwariadityasga3406@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/aditya-tiwari-ai/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/A-dityaTiwari">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
 ---
 
-<p align="center">
-  <i>"The best way to predict the future is to create it." - Peter Drucker</i>
-</p>
+## 👨🏻‍💻 About Me
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=3B82F6&center=true&vCenter=true&width=435&lines=Thanks+for+visiting!;Happy+Coding!" alt="Footer Typing SVG" />
-</p>
+<div align="center">
+
+<table>
+<tr>
+<td>
+
+```yaml
+profile:
+  name: "Aditya Tiwari"
+  role: "BS Data Science Student"
+  institution: "IIT Madras"
+
+currently_learning:
+  - Python
+  - SQL & PostgreSQL
+  - Mathematics & Statistics
+  - Computer Science
+
+interests:
+  - Artificial Intelligence
+  - Machine Learning
+  - Data Science
+  - Software Development
+
+current_mission:
+  - Strengthen fundamentals
+  - Build practical projects
+  - Explore emerging technologies
+```
+
+</td>
+</tr>
+</table>
+
+</div>
+
+I enjoy understanding how technology works, experimenting with ideas, and turning what I learn into practical projects.
+
+<details>
+<summary><b>🔍 More about my learning journey</b></summary>
+
+- Strengthening programming and problem-solving fundamentals.
+- Studying mathematics and statistics for Data Science.
+- Learning database management using PostgreSQL.
+- Exploring Linux and developer tools.
+- Gradually exploring AI and Machine Learning.
+
+</details>
+
+---
+
+<div align="center">
+
+### ✦ A personal philosophy ✦
+
+*"Learn deeply. Build patiently. Create things that matter."*
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/adityatiwari2005">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/A-dityaTiwari">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## ⚡ Tech Stack & Tools
+
+<div align="center">
+
+### Languages & Databases
+
+<img src="https://skillicons.dev/icons?i=python,postgres" />
+
+### Development Environment
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
+
+</div>
+
+<details>
+<summary><b>📚 Technologies I'm currently exploring</b></summary>
+
+- Python programming
+- PostgreSQL and SQL
+- Git version control
+- Linux development environment
+- Data Science and AI foundations
+
+</details>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+<h3>🐍 Python Projects</h3>
+
+A collection of practical Python learning projects.
+
+<b>Includes:</b>
+
+- Command-line Calculator
+- Mad-Libs Game
+
+<a href="https://github.com/A-dityaTiwari/python-projects">
+<img src="https://img.shields.io/badge/Explore_Repository-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+
+<td width="50%">
+
+<h3>🤖 Spec-Driven Development</h3>
+
+A guided workshop exploring LLM-assisted coding and Spec-Driven Development.
+
+<a href="https://github.com/A-dityaTiwari/SpecDrivenDevelopment">
+<img src="https://img.shields.io/badge/Explore_Repository-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📈 Contribution Activity
+
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=A-dityaTiwari&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" />
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="100%" src="./profile-summary-card-output/2077/0-profile-details.svg" />
+
+<img width="49%" src="./profile-summary-card-output/2077/1-repos-per-language.svg" />
+<img width="49%" src="./profile-summary-card-output/2077/2-most-commit-language.svg" />
+
+<img width="49%" src="./profile-summary-card-output/2077/3-stats.svg" />
+<img width="49%" src="./profile-summary-card-output/2077/4-productive-time.svg" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Thanks for visiting!
+
+*Always learning. Always building. Always improving.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:312E81,100:09090F&height=100&section=footer" width="100%" />
+
+</div>
